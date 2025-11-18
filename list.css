@@ -1,0 +1,64 @@
+body{
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.rEIoNaqv9efiuIrTplf8AQHaEK?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+
+
+}
+
+
+
+logo{
+    margin-top: 2px;
+      display: flex;
+    justify-content:left;
+    margin-bottom: 0;
+    font-size: 20px;
+    font-weight: 800;
+    color: rgb(246, 0, 221);
+    margin-left: 20px;
+    cursor: pointer;
+    transition: 0.5 ease-in-out;
+    font-family: sofia;
+}
+logo:hover{
+   color: white;
+     transition: 0.5 ease-in-out;
+}
+logo:active{
+    transform: scale(0.5);
+}
+nav{
+    margin-top: 0;
+    display: flex;
+    justify-content:space-around;
+    margin-right: 30px;
+
+}
+nav a{
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+    
+}
+nav a:hover{
+    color: rgb(8, 8, 8);
+    transform: scale(1.4);
+    transition: 0.5 ease-in-out;
+    
+}
+ul{
+    font-weight: 800;
+ margin-left: 20px;
+padding: 10px;
+color: white;
+}
+a{
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+a:hover{
+    transform: scale(1.2);
+}

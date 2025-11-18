@@ -1,0 +1,122 @@
+
+body{
+      background-image: url(https://inmusicblog.com/wp-content/uploads/2025/11/inmusic-article-cover-14-3.jpg);
+
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+color: white;
+}
+logo{
+    margin-top: 2px;
+      display: flex;
+    justify-content:left;
+    margin-bottom: 0;
+    font-size: 20px;
+    font-weight: 800;
+    color: pink;
+    margin-left: 20px;
+    cursor: pointer;
+    transition: 0.5 ease-in-out;
+}
+logo:hover{
+   color: white;
+    transform: scale(1.1);
+     transition: 0.5 ease-in-out;
+}
+logo:active{
+    transform: scale(0.5);
+}
+nav{
+    margin-top: 0;
+    display: flex;
+    justify-content:space-around;
+    margin-right: 30px;
+
+}
+nav a{
+    padding: 20px;
+    text-decoration: none;
+    color: aqua;
+    
+}
+nav a:hover{
+    color: rgb(8, 8, 8);
+    transform: scale(1.4);
+    transition: 0.5 ease-in-out;
+    
+}
+.home:hover{
+    color:red;
+}
+.about:hover{
+    color: rgb(255, 248, 48);
+
+}
+.blog:hover{
+    color:rgb(155, 255, 4);
+}
+.contact:hover{
+    color: blue;
+}
+
+img{
+    width: 15%;
+    margin-bottom:30px;
+    position: absolute;
+    bottom: 0;
+    box-shadow: 0 0 30px black;
+    
+}
+img:hover{
+    transform: scale(1.2);
+     box-shadow: 0 0 50px pink;
+}
+img:active{
+      transform: scale(0.8); 
+}
+.caption{
+    position: absolute;
+     bottom: 0;
+     margin-left: 17%;
+     margin-bottom: 20px;
+    
+    
+}
+h1{
+margin-bottom: 0;
+  cursor: pointer;
+  color: white;
+}
+h1:hover{
+    color:pink ;
+    text-shadow: 2px 2px 40px black;
+      transform: scale(1.1);
+}
+h1:active{
+      transform: scale(0.5);
+}
+p {
+     color: aqua;
+margin-top: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  
+}
+p:hover{
+    color: white;
+      text-decoration: none;
+        transform: scale(1.1);
+}
+
+audio{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin-right: 20px;
+      margin-bottom: 20px;
+      opacity: 0.1;
+}
+a{
+    text-decoration: none;
+}
